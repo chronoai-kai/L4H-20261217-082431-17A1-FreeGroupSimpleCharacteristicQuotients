@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$n\\geqslant 3$",
+      "id": "rank",
+      "lean_fragment": "∀ n : ℕ, 3 ≤ n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "finite simple",
+      "id": "target",
+      "lean_fragment": "∀ (S : Type) [Group S] [Finite S] [IsSimpleGroup S]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "free group $F_n$",
+      "id": "free",
+      "lean_fragment": "∀ f : FreeGroup (Fin n) →* S",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "no finite simple characteristic quotients",
+      "id": "kernel",
+      "lean_fragment": "Function.Surjective f → ¬ f.ker.Characteristic",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e410634dabb94065476bffe073d633d74cf5b70f",
+  "reading": {
+    "en": {
+      "contribution": "This would rule out any kernel fixed by all changes of free basis among the kernels giving a finite simple quotient in rank at least three.",
+      "credit": "The Kourovka Notebook attributes this conjecture to A. Lubotzky. Chen, Lubotzky and Tiep found rank two examples. Coulon and Fournier-Facio treated infinite simple targets. Hanany bounded the number of possible exceptions in certain families.",
+      "motivation": "A normal subgroup is preserved by inner automorphisms. Can it be preserved by every automorphism while the quotient is finite and simple?",
+      "statement": "For every integer $n\\ge 3$, the free group $F_n$ has no finite simple quotient whose kernel is invariant under every automorphism of $F_n$.",
+      "title": "Can a free group of rank at least three have a finite simple characteristic quotient?"
+    },
+    "zh": {
+      "contribution": "若猜想成立，秩至少为三时，每个产生有限单商的核都会被某个自由基变换改变。",
+      "credit": "《考罗夫卡笔记》将这一猜想归于 A. Lubotzky。Chen、Lubotzky 和 Tiep 给出了秩二的例子。Coulon 和 Fournier-Facio 研究了无限单商。Hanany 证明一些群族中至多有有限多个例外。",
+      "motivation": "正规子群在内自同构下保持不变。若商群有限且为单群，这个正规子群还能在全部自同构下保持不变吗？",
+      "statement": "对任意整数 $n\\ge 3$，自由群 $F_n$ 不存在核在 $F_n$ 的所有自同构下均保持不变的有限单商。",
+      "title": "秩至少为三的自由群能否有有限单特征商？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients",
+  "review_scope": {
+    "boundary_cases": "Rank three is included and rank two is excluded. Infinite simple groups do not qualify. The trivial group is excluded by simplicity.",
+    "correspondence": {
+      "conclusion": "For every integer $n\\ge 3$, the free group $F_n$ has no finite simple quotient whose kernel is invariant under every automorphism of $F_n$.",
+      "correspondence": "Every surjective map onto a finite simple group identifies its target with the quotient by its kernel. Conversely, the natural map to the quotient by a characteristic subgroup is surjective and has that subgroup as its kernel. Thus the negated characteristic condition for every such map rules out exactly the quotients in the source.",
+      "definitions": "A characteristic subgroup is fixed by every automorphism. A quotient is characteristic when the kernel of the quotient map is characteristic. The free group on Fin n has rank n.",
+      "hypotheses": "The rank is finite and at least three. A simple group is nontrivial. The target may be cyclic of prime order. A quotient map must be surjective.",
+      "reviewer": "site-review-BqyykZZOZLAk61VeXZu6mNDTtByf3PLJOvQB0vIOU_A",
+      "scope": "There is no restriction on the family of finite simple targets. The statement asks about a fixed kernel under all automorphisms, whereas Problem 21.81 asks about transitivity on a set of kernels.",
+      "source_statement": "Conjecture: For $n\\geqslant 3$, there are no finite simple characteristic quotients of the free group $F_n$."
+    },
+    "dependencies": "Mathlib free groups on finite sets, group homomorphisms, simple groups, kernels and characteristic subgroups.",
+    "domains": "All finite ranks at least three, all finite simple groups and every surjective group homomorphism from the specified free group.",
+    "nonvacuity": "A free group of rank three surjects onto the cyclic group of order two by sending one generator to the nonidentity element and the others to the identity. Swapping the first two generators changes this kernel.",
+    "preparer": "site-publication-e410634dabb94065476bffe073d633d74cf5b70f",
+    "reviewer": "site-review-BqyykZZOZLAk61VeXZu6mNDTtByf3PLJOvQB0vIOU_A",
+    "source_sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
+    "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "A. Lubotzky"
+    ],
+    "locator": "Kourovka Notebook Problem 21.82, canonical problem record, line 1, statement.text, version 1",
+    "path": "README.md",
+    "prior_credit": "The Kourovka Notebook attributes this conjecture to A. Lubotzky. Chen, Lubotzky and Tiep found rank two examples. Coulon and Fournier-Facio treated infinite simple targets. Hanany bounded the number of possible exceptions in certain families.",
+    "revision": "e410634dabb94065476bffe073d633d74cf5b70f",
+    "sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102"
+  },
+  "source_digest": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
+  "sources": {
+    "README.md": {
+      "sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.FreeGroup.Basic\nimport Mathlib.GroupTheory.SpecificGroups.Cyclic\nimport Mathlib.Algebra.Group.Subgroup.Ker\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 3 ≤ n →\n    ∀ (S : Type) [Group S] [Finite S] [IsSimpleGroup S],\n      ∀ f : FreeGroup (Fin n) →* S, Function.Surjective f → ¬ f.ker.Characteristic",
+    "state": "preparing",
+    "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6"
+  },
+  "target_id": "proposition"
+}
