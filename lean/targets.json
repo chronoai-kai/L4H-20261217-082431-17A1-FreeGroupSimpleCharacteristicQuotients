@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6",
+      "source": {
+        "revision": "e410634dabb94065476bffe073d633d74cf5b70f",
+        "path": "README.md",
+        "sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
+        "authors": [
+          "A. Lubotzky"
+        ],
+        "locator": "Kourovka Notebook Problem 21.82, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "The Kourovka Notebook attributes this conjecture to A. Lubotzky. Chen, Lubotzky and Tiep found rank two examples. Coulon and Fournier-Facio treated infinite simple targets. Hanany bounded the number of possible exceptions in certain families."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 3$, the free group $F_n$ has no finite simple quotient whose kernel is invariant under every automorphism of $F_n$.",
+          "title": "Can a free group of rank at least three have a finite simple characteristic quotient?",
+          "value": "This would rule out any kernel fixed by all changes of free basis among the kernels giving a finite simple quotient in rank at least three."
+        },
+        "zh": {
+          "statement": "对任意整数 $n\\ge 3$，自由群 $F_n$ 不存在核在 $F_n$ 的所有自同构下均保持不变的有限单商。",
+          "title": "秩至少为三的自由群能否有有限单特征商？",
+          "value": "若猜想成立，秩至少为三时，每个产生有限单商的核都会被某个自由基变换改变。"
+        }
+      }
+    }
+  }
 }
