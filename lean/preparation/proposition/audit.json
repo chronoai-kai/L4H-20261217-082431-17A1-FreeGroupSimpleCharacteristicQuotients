@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Chen, Lubotzky and Tiep exhibit rank-two examples, outside this domain.",
+      "clause": "rank",
+      "conclusion": "The conclusion must hold at the boundary rank and at every higher rank.",
+      "definitions": "The finite type of generators has exactly the specified cardinality.",
+      "dependencies": "The generators are indexed by a finite set and used in the Mathlib free group.",
+      "hypotheses": "The rank lower bound is a separate premise before the target group is bound.",
+      "nonvacuity": "Rank three is allowed and admits epimorphisms onto finite cyclic groups of prime order.",
+      "quantifiers": "Every natural rank from three upward is universally quantified.",
+      "scope_and_credit": "The threshold reproduces Lubotzky's conjecture recorded in the Notebook.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Infinite simple characteristic quotients lie outside the finite target hypothesis.",
+      "clause": "target",
+      "conclusion": "Every surjection onto a group in that class has a noncharacteristic kernel.",
+      "definitions": "The target is finite in its underlying type and simple as a group.",
+      "dependencies": "The simple group typeclass and finite typeclass implement the two independent restrictions.",
+      "hypotheses": "The formalization requires finiteness and simplicity before quantifying over homomorphisms.",
+      "nonvacuity": "Cyclic groups of prime order meet the finite simple target hypotheses.",
+      "quantifiers": "The proposition ranges over every finite simple group type and group structure.",
+      "scope_and_credit": "Hanany's corollary bounds possible exceptions in fixed families and preserves the broader conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank three the same canonical free group construction applies without any change.",
+      "clause": "free",
+      "conclusion": "The conclusion is imposed on the particular homomorphism whenever it is surjective.",
+      "definitions": "The free group on the finite index type is the rank specified in the source.",
+      "dependencies": "Every finite generating tuple in the target gives a surjection from the free group on that many generators.",
+      "hypotheses": "Homomorphism witnesses retain multiplication and identity in the exact domain and codomain.",
+      "nonvacuity": "The universal property gives maps by assigning arbitrary images to the generators.",
+      "quantifiers": "For each rank and chosen finite simple target, every group homomorphism is tested.",
+      "scope_and_credit": "The target keeps the free source group and does not replace it with a surface group.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nonsurjective maps are excluded, including the constant map to any nontrivial target.",
+      "clause": "kernel",
+      "conclusion": "The negated characteristic predicate asserts that the required universal invariance fails.",
+      "definitions": "Characteristic means the kernel is setwise invariant under all ambient group automorphisms.",
+      "dependencies": "The first isomorphism theorem and the kernel of the quotient projection give the equivalence in both directions.",
+      "hypotheses": "Surjectivity ensures the first isomorphism theorem identifies the quotient with the specified target.",
+      "nonvacuity": "The kernel of any surjection is normal, so its ordinary quotient is well defined.",
+      "quantifiers": "Every surjective homomorphism onto a finite simple target must violate characteristicity of its kernel.",
+      "scope_and_credit": "The conjecture makes a finite quotient claim, while the cited infinite examples clarify the boundary.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7ed631556aa685329fbe055134f178ea6379da1034cb237efed8c14125a9e284",
+  "repository": "lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients",
+  "reviewer_operation": "site-review-BqyykZZOZLAk61VeXZu6mNDTtByf3PLJOvQB0vIOU_A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The one frozen statement is the conjecture in Notebook paragraph 1308.1. The rank-two remark in paragraph 1308.2 concerns a separate source reference and is outside the frozen record. The Lean target quantifies over all natural ranks at least three and all homomorphisms onto a finite simple group. It excludes a kernel fixed by every automorphism. The first isomorphism theorem identifies this with the absence of finite simple characteristic quotients. Hanany's Corollary 1.11 gives finiteness of exceptions in a fixed family and rank. The other cited results concern rank two or infinite target groups.",
+  "source_digest": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
+  "target_id": "proposition"
+}
