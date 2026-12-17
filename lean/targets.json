@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6",
-      "source": {
-        "revision": "e410634dabb94065476bffe073d633d74cf5b70f",
-        "path": "README.md",
-        "sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
-        "authors": [
-          "A. Lubotzky"
-        ],
-        "locator": "Kourovka Notebook Problem 21.82, canonical problem record, line 1, statement.text, version 1",
-        "prior_credit": "The Kourovka Notebook attributes this conjecture to A. Lubotzky. Chen, Lubotzky and Tiep found rank two examples. Coulon and Fournier-Facio treated infinite simple targets. Hanany bounded the number of possible exceptions in certain families."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $n\\ge 3$, the free group $F_n$ has no finite simple quotient whose kernel is invariant under every automorphism of $F_n$.",
@@ -35,7 +23,43 @@
           "title": "秩至少为三的自由群能否有有限单特征商？",
           "value": "若猜想成立，秩至少为三时，每个产生有限单商的核都会被某个自由基变换改变。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Rank three is included and rank two is excluded. Infinite simple groups do not qualify. The trivial group is excluded by simplicity.",
+        "correspondence": {
+          "conclusion": "For every integer $n\\ge 3$, the free group $F_n$ has no finite simple quotient whose kernel is invariant under every automorphism of $F_n$.",
+          "correspondence": "Every surjective map onto a finite simple group identifies its target with the quotient by its kernel. Conversely, the natural map to the quotient by a characteristic subgroup is surjective and has that subgroup as its kernel. Thus the negated characteristic condition for every such map rules out exactly the quotients in the source.",
+          "definitions": "A characteristic subgroup is fixed by every automorphism. A quotient is characteristic when the kernel of the quotient map is characteristic. The free group on Fin n has rank n.",
+          "hypotheses": "The rank is finite and at least three. A simple group is nontrivial. The target may be cyclic of prime order. A quotient map must be surjective.",
+          "reviewer": "site-review-BqyykZZOZLAk61VeXZu6mNDTtByf3PLJOvQB0vIOU_A",
+          "scope": "There is no restriction on the family of finite simple targets. The statement asks about a fixed kernel under all automorphisms, whereas Problem 21.81 asks about transitivity on a set of kernels.",
+          "source_statement": "Conjecture: For $n\\geqslant 3$, there are no finite simple characteristic quotients of the free group $F_n$."
+        },
+        "dependencies": "Mathlib free groups on finite sets, group homomorphisms, simple groups, kernels and characteristic subgroups.",
+        "domains": "All finite ranks at least three, all finite simple groups and every surjective group homomorphism from the specified free group.",
+        "evidence": {
+          "audit_sha256": "217997e97e8b847249297588107425c88a5a9fce79b80e8191c7b5bb39162947",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7ed631556aa685329fbe055134f178ea6379da1034cb237efed8c14125a9e284"
+        },
+        "nonvacuity": "A free group of rank three surjects onto the cyclic group of order two by sending one generator to the nonidentity element and the others to the identity. Swapping the first two generators changes this kernel.",
+        "preparer": "site-publication-e410634dabb94065476bffe073d633d74cf5b70f",
+        "reviewer": "site-review-BqyykZZOZLAk61VeXZu6mNDTtByf3PLJOvQB0vIOU_A",
+        "source_sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102",
+        "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6"
+      },
+      "source": {
+        "authors": [
+          "A. Lubotzky"
+        ],
+        "locator": "Kourovka Notebook Problem 21.82, canonical problem record, line 1, statement.text, version 1",
+        "path": "README.md",
+        "prior_credit": "The Kourovka Notebook attributes this conjecture to A. Lubotzky. Chen, Lubotzky and Tiep found rank two examples. Coulon and Fournier-Facio treated infinite simple targets. Hanany bounded the number of possible exceptions in certain families.",
+        "revision": "e410634dabb94065476bffe073d633d74cf5b70f",
+        "sha256": "19974e414abf0ec4bd0a4433d09c437f7284916cd926e814cf9b30cd3437b102"
+      },
+      "state": "ready",
+      "target_digest": "0740129dfae10b0c8e3dae082c6af1d6fb994240e4c8701d175279ccef6c14f6"
     }
   }
 }
