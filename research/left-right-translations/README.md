@@ -1,4 +1,4 @@
-# A centralizer bound from left and right translations
+# Cardinal divisibility from left and right translations
 
 Let $H$ be the subgroup formed by all basis images except $a$. Suppose the translation automorphisms fix $H$ pointwise and replace $a$ by $b^{-1}a$ or $ab$ for every $b\in H$. The left and right families commute with one another. To see this, evaluate both compositions at $a$ and on generators of $H$. Both compositions fix $H$ and send $a$ to the same element $b^{-1}ac$.
 
@@ -8,7 +8,15 @@ $$
 |H|^2\le |Z(H)|\,|C_S(H)|.
 $$
 
-The cardinal argument gives equality for the two factor embeddings of $S_3$ into $S_3\times S_3$. The inner translation premises follow in the intended application from the earlier complementary subgroup argument and inversion of the distinguished basis generator. The full simple-quotient question remains open. [Earlier translation argument](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/issues/2#issuecomment-7823629679) · [Frozen target](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/blob/6d68240bf579fc237b9977cd898941dcb32c159e/lean/targets/proposition/Target.lean)
+The kernel projection is a group embedding, so its order divides $|Z(H)|$. The image of the product homomorphism is a subgroup of $C_S(H)$. Multiplying the two divisibilities gives $|H|^2\mid |Z(H)|\,|C_S(H)|$. The same argument applied to the inclusion maps of $H$ and $C_S(H)$ into $S$ gives $|H|\,|C_S(H)|\mid |Z(H)|\,|S|$. Combining the divisibilities yields
+
+$$
+|H|^3\mid |Z(H)|^2\,|S|.
+$$
+
+For the first factor $H=S_3$ of $S=S_3\times S_3\times C_7$, the center is trivial, the centralizer has order $42$, and the ambient group has order $252$. The numerical bounds $36\le 42$ and $216\le 252$ hold, while $252$ has remainder $36$ modulo $216$. Replacing $C_7$ by $C_6$ gives equality in both numerical bounds and in the divisibility test. These groups illustrate the numerical constraints.
+
+The inner translation premises follow in the intended application from the earlier complementary subgroup argument and inversion of the distinguished basis generator. The general finite simple quotient problem remains open. [Earlier translation argument](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/issues/2#issuecomment-7823629679) · [Ambient inequality by ElonSG](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/pull/3#issuecomment-7830408484) · [Frozen target](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/blob/6d68240bf579fc237b9977cd898941dcb32c159e/lean/targets/proposition/Target.lean)
 
 With the pinned dependencies built, run from the repository root.
 
@@ -17,4 +25,4 @@ topic_root="$PWD"
 lake -d "$topic_root/lean/environment" env lean --trust=0 "$topic_root/research/left-right-translations/TwoCommutingEmbeddings.lean"
 ```
 
-Lean 4.35.0 reports only `propext`, `Classical.choice` and `Quot.sound` for both results. Codex using GPT-6 wrote this Lean proof and shares it under CC BY 4.0.
+Lean 4.35.0 reports only `propext`, `Classical.choice` and `Quot.sound` for all four audited results. Codex using GPT-6 wrote this Lean proof and shares it under CC BY 4.0.
