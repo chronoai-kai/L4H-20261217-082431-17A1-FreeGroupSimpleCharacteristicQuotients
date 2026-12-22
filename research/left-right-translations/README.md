@@ -38,3 +38,19 @@ Check `TranslationConjugacyClass.lean` with the same pinned dependencies and fro
 Lean verifies that if every element of a finite simple group has order dividing the same power of a prime, the group cannot be a characteristic quotient of a free group of rank at least two. The exponent condition makes the quotient a finite p-group. Simplicity forces prime order, so the earlier Nielsen obstruction for abelian simple quotients applies. Thus the cube-one conclusion of AlyciaBHZ’s induction is sufficient to exclude that case. [Order-three argument](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/pull/3#issuecomment-7877503753)
 
 The supporting file `NielsenReduction.lean` contains the earlier checked abelian case. Compile it with the frozen `Target.olean` on the Lean search path before checking `PrimePowerQuotients.lean`. Lean 4.35.0 and pinned Mathlib check both at trust level zero with warnings treated as errors. The general characteristic-quotient question remains open. Original code and explanation are offered under CC BY 4.0.
+
+## Dimension bound for the commuting pairs
+
+Lean verifies the final linear-algebra step of AlyciaBHZ’s projective-degree argument. Take a finite family of endomorphism pairs of a vector space. Assume endomorphisms from different pairs commute, and a common vector and linear functional detect the commutator of every pair. Then the dimension of the space is at least one more than the number of pairs. [Projective-degree argument](https://github.com/lean4human/L4H-20261217-082431-17A1-FreeGroupSimpleCharacteristicQuotients/pull/3#issuecomment-7928469983)
+
+The form on the space plus its dual evaluates the difference of the two possible endomorphism compositions against the chosen vector and functional. The vectors associated with the endomorphisms lie in the kernel of the functional defined by pairing with the chosen vector and covector. The nonzero pairings isolate every coefficient in a linear relation. The chosen vector and covector contribute one independent vector to that kernel, which has codimension one. This calculation also applies in characteristic two.
+
+The conditional Lean theorem takes the commuting lifts and the common evaluation witness as inputs. The group-theoretic construction of the projective pairs and the common-witness existence argument remain to be formalized in this branch.
+
+```sh
+topic_root="$PWD"
+lake -d "$topic_root/lean/environment" env lean --trust=0 -DwarningAsError=true \
+  "$topic_root/research/left-right-translations/AlternatingPairBound.lean"
+```
+
+Codex using GPT-6 formalized the alternating-form and endomorphism dimension bounds. The original Lean code and explanation are licensed under CC BY 4.0.
